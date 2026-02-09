@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thomas Cognée-Galande | Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0b0c;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px;
+      background: linear-gradient(to bottom, #000, #111);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      max-width: 600px;
+      font-size: 1.2rem;
+      opacity: 0.8;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: 1px solid white;
+      text-decoration: none;
+      color: white;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: white;
+      color: black;
+    }
+
+    section {
+      padding: 80px 15%;
+    }
+
+    h2 {
+      font-size: 2rem;
+      border-left: 4px solid white;
+      padding-left: 15px;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #141416;
+      padding: 25px;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: #1c1c1f;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: black;
+      opacity: 0.8;
+    }
+
+    @media(max-width: 768px) {
+      section {
+        padding: 60px 8%;
+      }
+
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header>
+    <h1>Thomas Cognée-Galande</h1>
+    <p>
+      Technicien supérieur en génie mécanique, spécialisé en conception et industrialisation.
+      Passionné par l’automobile et la performance mécanique.
+    </p>
+    <a href="#contact" class="btn">Me contacter</a>
+  </header>
+
+  <!-- COMPETENCES -->
+  <section>
+    <h2>Compétences</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>Conception 3D</h3>
+        <p>Modélisation de pièces et ensembles complexes sous Creo Parametric.</p>
+      </div>
+
+      <div class="card">
+        <h3>Procédés de fabrication</h3>
+        <p>Usinage, contrôle qualité, industrialisation de solutions mécaniques.</p>
+      </div>
+
+      <div class="card">
+        <h3>Technologies automobiles</h3>
+        <p>Transmission, freinage, suspension et motorisation.</p>
+      </div>
+
+      <div class="card">
+        <h3>Gestion de projet</h3>
+        <p>Planification, suivi technique, communication interservices.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section>
+    <h2>Expérience</h2>
+
+    <div class="card">
+      <h3>Technicien amélioration continue – CEA Le Ripault (3 ans)</h3>
+      <p>
+        Alternance dans un environnement industriel exigeant :
+        optimisation des outillages, réduction des non-conformités,
+        fiabilisation des opérations d’assemblage en collaboration
+        avec la production et les méthodes.
+      </p>
+    </div>
+
+    <div class="card" style="margin-top:20px;">
+      <h3>Agent polyvalent – Domaine viticole (étés)</h3>
+      <p>
+        Expérience humaine enrichissante : travail en équipe, adaptabilité,
+        réactivité sur le terrain.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- PASSION -->
+  <section>
+    <h2>Passion automobile</h2>
+
+    <div class="card">
+      <p>
+        Passionné depuis l’enfance, j’ai développé une forte curiosité technique
+        grâce à la restauration et l’entretien de véhicules, ainsi qu’à la préparation
+        off-road. Cette passion guide mon projet professionnel dans le secteur automobile.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+
+    <div class="card">
+      <p>📧 Email : <strong>t.cogneegalande@gmail.com</strong></p>
+      <p>📞 Téléphone : <strong>06 38 38 32 36</strong></p>
+      <p>
+        🔗 LinkedIn :
+        <a class="btn" href="https://www.linkedin.com" target="_blank">Voir mon profil</a>
+      </p>
+      <p>
+        📄 CV :
+        <a class="btn" href="#" target="_blank">Télécharger</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 – Thomas Cognée-Galande | Portfolio Engineering
+  </footer>
+
+</body>
+</html>
